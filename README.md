@@ -21,5 +21,3 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 - [Pinterest](https://pin.it/2PFtMkHi5)  
 - [Substack](https://substack.com/@pannyabsurdit45)  
 - [Discord](https://discord.com/users/1566455689147195443) (panny\_absurdit45)
-
-<sub>yellow alien, sunglasses, green poncho. no hurry.</sub>
