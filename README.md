@@ -1,3 +1,4 @@
+![Banner](Banner_GitHub_1.png)
 # hi, i'm panny 🍌
 
 *a student of anything*
@@ -14,6 +15,8 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 ### what i'm into
 
 - Studying (a bit of everything)
+- DIY Tech, Sewing and stuff
+- 
 
 ### where else to find me
 
@@ -21,3 +24,4 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 - [Pinterest](https://pin.it/2PFtMkHi5)  
 - [Substack](https://substack.com/@pannyabsurdit45)  
 - [Discord](https://discord.com/users/1566455689147195443) (panny\_absurdit45)
+- [Steam](https://steamcommunity.com/id/panny-absurdit45)
