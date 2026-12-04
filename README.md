@@ -9,7 +9,7 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 
 - scripts and experiments  
 - small games and apps  
-- obsidian css snippets, plugins and themes  
+- Obsidian css snippets, plugins and themes  
 - other coding stuff
 
 ### what i'm into
@@ -20,8 +20,9 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 
 ### where else to find me
 
-- [YouTube](https://www.youtube.com/@Panny_Absurditas)  
-- [Pinterest](https://pin.it/2PFtMkHi5)  
-- [Substack](https://substack.com/@pannyabsurdit45)  
-- [Discord](https://discord.com/users/1566455689147195443) (panny\_absurdit45)
-- [Steam](https://steamcommunity.com/id/panny-absurdit45)
+- [👤 My Website](https://main.pannyabsurdit45.workers.dev/)
+- [🎬 YouTube](https://www.youtube.com/@Panny_Absurditas)  
+- [🎨 Pinterest](https://pin.it/2PFtMkHi5)  
+- [📖 Substack](https://substack.com/@pannyabsurdit45)  
+- [💬 Discord](https://discord.com/users/1566455689147195443)
+- [🎮 Steam](https://steamcommunity.com/id/panny-absurdit45)
