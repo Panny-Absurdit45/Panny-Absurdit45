@@ -23,7 +23,7 @@ i study random stuff in my free time, and sometimes i write a bit of code cuz wh
 
 ### my other social media profiles
 
-- [<img src="icons/Panny_Website_Button.svg" width="18" align="absmiddle" alt="👤 My Website" />](https://main.pannyabsurdit45.workers.dev/)  
+- [<img src="icons/Panny_Website_Button.svg" height="35" align="absmiddle" alt="👤 My Website" />](https://main.pannyabsurdit45.workers.dev/)  
 - [<img src="icons/Youtube_Logo2.svg" height="35" align="absmiddle" alt="🎬 YouTube" />](https://www.youtube.com/@Panny_Absurditas)  
 - [<img src="icons/Pinterest_Logo2.svg" height="35" align="absmiddle" alt="🎨 Pinterest" />](https://pin.it/2PFtMkHi5)  
 - [<img src="icons/SubStack_Logo2.svg" height="35" align="absmiddle" alt="📖 SubStack" />](https://substack.com/@pannyabsurdit45)  
